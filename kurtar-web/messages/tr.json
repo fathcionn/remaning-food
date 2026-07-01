@@ -1,0 +1,394 @@
+{
+  "common": {
+    "getApp": "Uygulamayı indir",
+    "forRestaurants": "İşletmeler için",
+    "becomePartner": "Partner ol",
+    "learnMore": "Daha fazla",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "downloadOn": "İndir:",
+    "getItOn": "İndir:",
+    "emailPlaceholder": "sen@eposta.com",
+    "subscribe": "Haber ver",
+    "subscribed": "Listedesin 🎉",
+    "newsletterError": "Bir şeyler ters gitti. Tekrar dene.",
+    "backHome": "Ana sayfaya dön"
+  },
+  "nav": {
+    "howItWorks": "Nasıl çalışır",
+    "categories": "Kategoriler",
+    "impact": "Etki",
+    "forRestaurants": "İşletmeler için",
+    "about": "Hakkında",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "themeToggle": "Karanlık modu değiştir",
+    "langSwitch": "Dili değiştir"
+  },
+  "hero": {
+    "badge": "Türkiye'de yayında",
+    "titlePre": "Güzel yemek,",
+    "titleHighlight": "son dakika",
+    "titlePost": "fiyatına.",
+    "subtitle": "Yakınındaki restoran ve fırınların gün sonu indirimli yemekleri — taze, lezzetli ve kapanmadan önce %70'e varan indirimle.",
+    "ctaSecondary": "Bir işletmem var",
+    "ratingNote": "50.000+ fırsat avcısının favorisi",
+    "phoneAlt": "Kurtar uygulamasının yakındaki fırsatları gösteren Keşfet ekranı",
+    "discoverTitle": "Keşfet",
+    "nearYou": "Yakınında",
+    "pickLater": "{time} öncesi al",
+    "bag": "Sürpriz Paket",
+    "left": "{n} kaldı"
+  },
+  "marquee": {
+    "label": "Türkiye genelinde {n}+ partner restoran ve fırının tercihi"
+  },
+  "how": {
+    "eyebrow": "Yemekseverler için",
+    "title": "Üç dokunuşta harika fırsatlar",
+    "subtitle": "Kupon yok, uğraş yok. Fırsatı bul, rezerve et, eve giderken al.",
+    "steps": [
+      {
+        "title": "Yakınındaki fırsatları keşfet",
+        "body": "Harita veya liste ile çevrendeki indirimli yemekleri gerçek zamanlı gör."
+      },
+      {
+        "title": "Saniyeler içinde rezerve et",
+        "body": "Sürpriz Paketi ya da belirli bir ürünü bitmeden kap. Uygulamadan veya teslimde öde."
+      },
+      {
+        "title": "Al ve keyfini çıkar",
+        "body": "Teslim kodunu göster, verilen sürede yemeğini al ve tasarrufun tadını çıkar."
+      }
+    ]
+  },
+  "categories": {
+    "eyebrow": "Her damak için bir şeyler",
+    "title": "Her kategoride fırsat",
+    "subtitle": "Sabahın taze poğaçasından gece yarısı burgerine — yakınında her zaman harika bir fırsat var.",
+    "items": [
+      { "name": "Fırın", "icon": "croissant" },
+      { "name": "Burger", "icon": "beef" },
+      { "name": "Tatlı", "icon": "cake" },
+      { "name": "Kahve & içecek", "icon": "coffee" },
+      { "name": "Pizza", "icon": "pizza" },
+      { "name": "Market", "icon": "shopping-basket" },
+      { "name": "Sağlıklı", "icon": "salad" },
+      { "name": "Sürpriz Paket", "icon": "gift" }
+    ]
+  },
+  "impact": {
+    "eyebrow": "Büyük fırsatlar, daha büyük tasarruf",
+    "title": "Tasarruf hızla birikir",
+    "subtitle": "Her sipariş daha az parayla harika bir öğün demek — topluluğumuzun şimdiye dek kaptıkları işte burada.",
+    "items": [
+      { "id": "meals", "label": "Tamamlanan sipariş", "suffix": "+" },
+      { "id": "deals", "label": "Kapılan fırsat", "suffix": "+" },
+      { "id": "money", "label": "Müşteri tasarrufu", "prefix": "₺", "suffix": "+" },
+      { "id": "partners", "label": "Partner restoran", "suffix": "+" }
+    ]
+  },
+  "features": {
+    "eyebrow": "Fırsat için tasarlandı",
+    "title": "Güzel yemekten tasarruf için gereken",
+    "titleAccent": "her şey",
+    "heroNote": "Kapmak için kalan süre",
+    "subtitle": "Mahallene göre tasarlanmış, hızlı ve keyifli bir deneyim.",
+    "items": [
+      {
+        "title": "Canlı geri sayımlı fırsatlar",
+        "body": "Şu an neyin mevcut olduğunu ve kapmak için ne kadar zamanın kaldığını tam olarak gör.",
+        "icon": "timer"
+      },
+      {
+        "title": "Yakındaki fırsatlar haritası",
+        "body": "Çevrendeki fırsatları interaktif haritada gör; kategori, mesafe ve fiyata göre filtrele.",
+        "icon": "map-pin"
+      },
+      {
+        "title": "Teslim kodu & QR",
+        "body": "Basit bir kod teslimatı anında yapar — çıktı yok, gereksiz konuşma yok.",
+        "icon": "qr-code"
+      },
+      {
+        "title": "Favoriler & akıllı bildirim",
+        "body": "Sevdiğin mekânları takip et, taze fırsat paylaştıkları an haberdar ol.",
+        "icon": "bell"
+      },
+      {
+        "title": "Güvenilir puanlar",
+        "body": "Gerçek kullanıcıların yorumları en lezzetli paketleri seçmene yardım eder.",
+        "icon": "star"
+      },
+      {
+        "title": "Tasarruf takibin",
+        "body": "Her siparişle biriken tasarrufunu izle — her fırsatın sana tam olarak ne kadar kazandırdığını gör.",
+        "icon": "wallet"
+      }
+    ]
+  },
+  "screenshots": {
+    "eyebrow": "Bir göz at",
+    "title": "Şık, hızlı ve ana için tasarlandı",
+    "subtitle": "Kurtar deneyiminden bir kesit.",
+    "shots": [
+      { "caption": "Fırsatları canlı haritada keşfet" },
+      { "caption": "Sürpriz Paketi saniyeler içinde rezerve et" },
+      { "caption": "Teslim kodunu göster" },
+      { "caption": "Tasarrufunu takip et" }
+    ]
+  },
+  "restaurantsTeaser": {
+    "eyebrow": "Restoran & fırınlar için",
+    "title": "Fazlanı gelire dönüştür",
+    "subtitle": "Gün sonunda kalanları listele, kaybedeceğin stoktan gelir elde et — üstelik yeni bir yakın müşteri dalgasına ulaş.",
+    "bullets": [
+      "Satılmayan yemekten gelir elde et",
+      "Mahallendeki yeni müşterilere ulaş",
+      "Kalan stoğu kapanmadan elden çıkar",
+      "Başlaması ücretsiz — peşin maliyet yok"
+    ],
+    "cta": "Partner ol",
+    "dashboardLabel": "Partner paneli",
+    "todayRescued": "Bugün satılan",
+    "revenue": "Kazanılan gelir"
+  },
+  "testimonials": {
+    "eyebrow": "Topluluğun favorisi",
+    "title": "İnsanlar (ve mekânlar) güzel fırsatlara bayılıyor",
+    "items": [
+      {
+        "quote": "Her hafta tasarruf ediyorum ve Sürpriz Paketler cidden heyecan verici. Bu sabahki fırın paketim inanılmazdı.",
+        "name": "Elif Y.",
+        "role": "Müşteri · İstanbul",
+        "rating": 5
+      },
+      {
+        "quote": "Gün sonu tepsilerimiz eskiden öylece dururdu. Şimdi dakikalar içinde tükeniyor ve sadık müşteriler kazandık.",
+        "name": "Mehmet Fırın",
+        "role": "Fırın sahibi · İzmir",
+        "rating": 5
+      },
+      {
+        "quote": "Eve dönerken akşam yemeğini üçte bir fiyatına almak hiç eskimiyor. Uygulama çok akıcı.",
+        "name": "Can D.",
+        "role": "Müşteri · Ankara",
+        "rating": 5
+      },
+      {
+        "quote": "Kurulum on dakika sürdü. Panel, ne kadar ek gelir elde ettiğimizi net gösteriyor.",
+        "name": "Zeynep · Café Mola",
+        "role": "Restoran · İstanbul",
+        "rating": 5
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Bilmekte fayda var",
+    "title": "Sıkça sorulan sorular",
+    "items": [
+      {
+        "q": "Yemekler taze ve güvenli mi?",
+        "a": "Evet. Listelenen her şey, zamanında satılmamış kusursuz yemeklerdir. Partnerler normal servisteki gıda güvenliği standartlarını uygular ve her fırsatta alerjen bilgisi gösterilir."
+      },
+      {
+        "q": "Teslim nasıl işliyor?",
+        "a": "Uygulamadan rezerve et, ardından siparişinde yazan teslim aralığında mekâna git. Teslim kodunu veya QR'ı göster, hepsi bu."
+      },
+      {
+        "q": "Nasıl ödüyorum?",
+        "a": "Uygulamadan kartla güvenle öde ya da uygun yerlerde teslimde nakit seç. Fişin ve teslim kodun sipariş geçmişinde durur."
+      },
+      {
+        "q": "Kurtar hangi şehirlerde?",
+        "a": "Türkiye'nin büyük şehirlerinde yayındayız ve her hafta yeni mahalleler ekliyoruz. Yakınında ne var görmek için uygulamayı aç."
+      },
+      {
+        "q": "Restoranlar nasıl katılır?",
+        "a": "Başlaması ücretsiz. İşletmeler için sayfasından kaydol, fazlanı saniyeler içinde listele ve hemen gelir kazanmaya başla."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Harika fırsatlar, bitmeden yakala.",
+    "subtitle": "Yakınındaki binlerce fırsat avcısına katıl. Kurtar'ı ücretsiz indir ya da e-postanı bırak, sana bağlantı gönderelim.",
+    "note": "Asla spam yok. İstediğin an çık."
+  },
+  "footer": {
+    "tagline": "Yakınındaki güzel yemek, son dakika fiyatına.",
+    "newsletterTitle": "Fırsat bültenini al",
+    "madeWith": "Güzel yemek, daha iyi fiyatlar",
+    "rights": "Tüm hakları saklıdır.",
+    "columns": {
+      "product": {
+        "title": "Ürün",
+        "links": [
+          { "label": "Nasıl çalışır", "href": "/#how" },
+          { "label": "Kategoriler", "href": "/#categories" },
+          { "label": "Etki", "href": "/#impact" },
+          { "label": "Özellikler", "href": "/#features" }
+        ]
+      },
+      "company": {
+        "title": "Şirket",
+        "links": [
+          { "label": "Hakkında", "href": "/about" },
+          { "label": "İşletmeler için", "href": "/restaurants" },
+          { "label": "Kariyer", "href": "/about" },
+          { "label": "Basın", "href": "/about" }
+        ]
+      },
+      "legal": {
+        "title": "Yasal",
+        "links": [
+          { "label": "Gizlilik Politikası", "href": "/privacy" },
+          { "label": "Kullanım Şartları", "href": "/terms" },
+          { "label": "Çerez Politikası", "href": "/privacy" }
+        ]
+      },
+      "support": {
+        "title": "Destek",
+        "links": [
+          { "label": "Yardım merkezi", "href": "/about" },
+          { "label": "İletişim", "href": "/about" },
+          { "label": "Gıda güvenliği", "href": "/about" }
+        ]
+      }
+    }
+  },
+  "restaurants": {
+    "hero": {
+      "badge": "Restoran & fırınlar için",
+      "titlePre": "Parayı çöpe atmayı",
+      "titleHighlight": "bırak.",
+      "titlePost": "",
+      "subtitle": "Gün sonu fazlanı Kurtar'da listele; gelir kazan, yeni müşterilere ulaş ve kapanmadan elden çıkar — hem de peşin maliyet olmadan.",
+      "cta": "Partner ol",
+      "note": "Başlaması ücretsiz · 10 dakikada kurulum · Aylık ücret yok"
+    },
+    "how": {
+      "eyebrow": "Partnerlik nasıl işler",
+      "title": "Fazladan satışa dört adımda",
+      "steps": [
+        { "title": "Saniyeler içinde listele", "body": "Kalanı Sürpriz Paket veya belirli ürün olarak ekle, fiyat ve teslim aralığı belirle." },
+        { "title": "Müşteriler rezerve eder", "body": "Yakındaki yemekseverler fırsatlarını gerçek zamanlı keşfedip rezerve eder." },
+        { "title": "Teslim alırlar", "body": "Teslimde kodu onayla — hızlı ve temassız." },
+        { "title": "Gelir kazanırsın", "body": "Satılmadan kalacak stoktan gelir elde et ve satışlarını büyüt." }
+      ]
+    },
+    "benefits": {
+      "eyebrow": "Partnerler Kurtar'ı neden seviyor",
+      "title": "İşletmeye iyi, kârına harika",
+      "items": [
+        { "title": "Ek gelir", "body": "Satılmayan yemeğin maliyetini zarar yazmak yerine geri kazan.", "icon": "trending-up" },
+        { "title": "Yeni müşteriler", "body": "Yakındaki insanlar seni keşfeder, sadık müşterin olur.", "icon": "users" },
+        { "title": "Stoğu elden çıkar", "body": "Kalan stoğu kaybetmek yerine kapanmadan hızlıca sat.", "icon": "tag" },
+        { "title": "Tam panel", "body": "Siparişleri, kazanılan geliri ve satılan adedi gerçek zamanlı takip et.", "icon": "layout-dashboard" },
+        { "title": "Peşin maliyet yok", "body": "Başlaması ücretsiz. Yalnızca sattığından küçük bir pay alırız.", "icon": "wallet" },
+        { "title": "Kolay teslim", "body": "Teslim kodu ve QR ile her teslimat hızlı ve temiz.", "icon": "qr-code" }
+      ]
+    },
+    "stats": {
+      "title": "Partnerler şimdiden kazanıyor",
+      "items": [
+        { "id": "revenue", "label": "Aylık ort. kazanım", "prefix": "₺", "suffix": "+" },
+        { "id": "selltime", "label": "Ort. tükenme süresi", "suffix": " dk" },
+        { "id": "rebooking", "label": "Geri dönen müşteri", "suffix": "%" }
+      ]
+    },
+    "form": {
+      "eyebrow": "Hemen başla",
+      "title": "Partner ol",
+      "subtitle": "Mekânını anlat, bir iş günü içinde sana ulaşalım.",
+      "name": "Restoran / fırın adı",
+      "contact": "Yetkili adı",
+      "city": "Şehir",
+      "phone": "Telefon",
+      "email": "E-posta",
+      "namePlaceholder": "Altın Fırın",
+      "contactPlaceholder": "Ad soyad",
+      "cityPlaceholder": "İstanbul",
+      "phonePlaceholder": "+90 5XX XXX XX XX",
+      "emailPlaceholder": "sen@isletme.com",
+      "submit": "Başvur",
+      "submitting": "Gönderiliyor…",
+      "successTitle": "Başvurun alındı 🎉",
+      "successBody": "Teşekkürler! Partnerlik ekibimiz bir iş günü içinde sana ulaşacak.",
+      "errorTitle": "Gönderilemedi",
+      "errorBody": "Lütfen bilgilerini kontrol edip tekrar dene.",
+      "required": "Bu alan zorunlu",
+      "invalidEmail": "Geçerli bir e-posta gir"
+    },
+    "faq": {
+      "eyebrow": "Partner soruları",
+      "title": "Restoranlardan gelen sorular",
+      "items": [
+        { "q": "Maliyeti ne kadar?", "a": "Katılım ücretsiz. Yalnızca gerçekten sattığından küçük bir komisyon alırız — aylık ücret veya peşin maliyet yok." },
+        { "q": "Kurulum ne kadar sürer?", "a": "Yaklaşık on dakika. İşletme profilini oluştur, bir fırsat ekle, aynı gün yayında ol." },
+        { "q": "Yeni cihaz gerekir mi?", "a": "Hayır. Her şey mevcut telefonun veya tabletindeki ücretsiz partner uygulamasında çalışır." },
+        { "q": "Gıda güvenliğinden kim sorumlu?", "a": "Normal standartlarınla sen. Biz alerjen bilgisini müşteriye gösterir ve doğru listeleme isteriz." }
+      ]
+    }
+  },
+  "about": {
+    "hero": {
+      "badge": "Misyonumuz",
+      "titlePre": "Daha azına güzel yemek,",
+      "titleHighlight": "yakınındaki mekânlardan.",
+      "titlePost": "",
+      "subtitle": "Kurtar, gün sonu yemek fırsatlarının pazar yeridir — insanların daha azına iyi yemek yemesine, yerel mekânların da kapanmadan kalanları satmasına yardım eder."
+    },
+    "story": {
+      "title": "Kurtar'ı neden kurduk",
+      "paragraphs": [
+        "Her akşam restoran ve fırınların elinde, zamanında satılmamış kusursuz yemekler kalır — taze poğaçalar, sıcak öğünler ve hâlâ keyifle yenecek lezzetler.",
+        "Kurtar bu yemeği, onu çok daha uygun fiyata kapmaya bayılacak yakındaki insanlarla buluşturur. Cüzdanın için bir kazanç, son ürününe kadar gelir elde eden yerel işletmeler için bir kazanç.",
+        "Türkiye'de basit bir inançla başladık: güzel yemekte güzel bir fırsat yakalamak zahmetsiz, uygun ve hatta biraz keyifli olmalı."
+      ]
+    },
+    "values": {
+      "title": "Neyin arkasında duruyoruz",
+      "items": [
+        { "title": "Rakipsiz fiyatlar", "body": "Başarıyı, yakınında en uygun fiyata güzel yemekle ölçeriz.", "icon": "tag" },
+        { "title": "Herkese adil", "body": "Müşteriye adil fiyata güzel yemek, partnere gerçek gelir.", "icon": "scale" },
+        { "title": "Yereli destekle", "body": "Mahalle mahalle büyürüz, sevdiğin mekânları destekleriz.", "icon": "map-pin" },
+        { "title": "Keyifle basit", "body": "Güzel bir fırsat yakalamak bir yük değil, kolay ve keyifli olmalı.", "icon": "sparkles" }
+      ]
+    },
+    "cta": {
+      "title": "Sıradaki fırsatını yakala",
+      "subtitle": "Uygulamayı indir ya da bizimle partner ol — her fırsat önemli."
+    }
+  },
+  "legal": {
+    "privacy": {
+      "title": "Gizlilik Politikası",
+      "updated": "Son güncelleme: yer tutucu tarih",
+      "intro": "Bu yer tutucu içeriktir. Yayından önce incelenmiş gizlilik politikanla değiştir. Hangi verileri neden topladığını, nasıl sakladığını ve kullanıcı haklarını anlatmalı.",
+      "sections": [
+        { "h": "Topladığımız bilgiler", "p": "Yer tutucu: hesap bilgileri, yakındaki fırsatları göstermek için konum, sipariş geçmişi ve bildirimler için cihaz bilgisi." },
+        { "h": "Bilgileri nasıl kullanırız", "p": "Yer tutucu: hizmeti yürütmek, ilgili fırsatları göstermek, siparişleri işlemek ve uygulamayı geliştirmek için." },
+        { "h": "Paylaşım", "p": "Yer tutucu: sipariş detaylarını satın aldığın partnerle ve güvenilir hizmet sağlayıcılarla paylaşırız. Verini satmayız." },
+        { "h": "Haklarına", "p": "Yer tutucu: verine erişebilir, düzeltebilir veya silebilir ve bildirim tercihlerini istediğin an yönetebilirsin." },
+        { "h": "İletişim", "p": "Yer tutucu: ekibimize alt bilgideki iletişim e-postasından ulaş." }
+      ]
+    },
+    "terms": {
+      "title": "Kullanım Şartları",
+      "updated": "Son güncelleme: yer tutucu tarih",
+      "intro": "Bu yer tutucu içeriktir. Yayından önce incelenmiş şartlarınla değiştir.",
+      "sections": [
+        { "h": "Kurtar'ı kullanmak", "p": "Yer tutucu: uygunluk, hesap sorumlulukları ve hizmetin kabul edilebilir kullanımı." },
+        { "h": "Siparişler & teslim", "p": "Yer tutucu: rezervasyon, ödeme, teslim aralığı ve iptal politikası." },
+        { "h": "Partnerler", "p": "Yer tutucu: listeleme doğruluğu, gıda güvenliği sorumluluğu ve ücretler." },
+        { "h": "Sorumluluk", "p": "Yer tutucu: sorumluluk sınırları ve feragatler." },
+        { "h": "Değişiklikler", "p": "Yer tutucu: bu şartların nasıl ve ne zaman değişebileceği." }
+      ]
+    }
+  },
+  "notFound": {
+    "title": "Bu fırsat önce tükendi.",
+    "subtitle": "Aradığın sayfa burada değil — ama uygulamada seni bekleyen bir sürü güzel yemek var.",
+    "home": "Ana sayfaya dön"
+  }
+}

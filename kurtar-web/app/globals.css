@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+/* Class-based dark mode (toggled by adding `.dark` on <html>). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-display), var(--font-inter), ui-sans-serif, sans-serif;
+
+  /* Brand — warm coral / orange */
+  --color-brand-50: #fff3ee;
+  --color-brand-100: #ffe2d6;
+  --color-brand-200: #ffc4ad;
+  --color-brand-300: #ff9d78;
+  --color-brand-400: #ff7a47;
+  --color-brand-500: #ff5a1f;
+  --color-brand-600: #f23e00;
+  --color-brand-700: #c23100;
+  --color-brand-800: #962701;
+  --color-brand-900: #5e1900;
+
+  /* Impact green */
+  --color-leaf-50: #ecfdf5;
+  --color-leaf-100: #d1fae5;
+  --color-leaf-400: #34d399;
+  --color-leaf-500: #10b981;
+  --color-leaf-600: #059669;
+  --color-leaf-700: #047857;
+
+  --radius-2xl: 1.25rem;
+  --radius-3xl: 1.75rem;
+  --radius-4xl: 2.25rem;
+
+  --animate-marquee: marquee 42s linear infinite;
+  --animate-float: float 9s ease-in-out infinite;
+  --animate-aurora: aurora 20s ease-in-out infinite;
+}
+
+/* Semantic, theme-flipping tokens. */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-subtle: var(--subtle);
+  --color-line: var(--line);
+}
+
+:root {
+  --bg: #fbf7f4;
+  --surface: #ffffff;
+  --fg: #100f0e;
+  --muted: #57534e;
+  --subtle: #8a847e;
+  --line: #1109050f;
+}
+
+.dark {
+  --bg: #0a0908;
+  --surface: #151310;
+  --fg: #f4f1ec;
+  --muted: #a8a29a;
+  --subtle: #79736b;
+  --line: #ffffff14;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-line);
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-brand-500);
+    color: #fff;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand-500);
+    outline-offset: 2px;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-16px);
+  }
+}
+@keyframes aurora {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(5%, -4%) scale(1.12);
+  }
+  66% {
+    transform: translate(-4%, 5%) scale(0.94);
+  }
+}
+
+/* Headline keyword gradient. */
+.gradient-text {
+  background-image: linear-gradient(
+    115deg,
+    var(--color-brand-600),
+    var(--color-brand-400) 42%,
+    var(--color-leaf-500)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Frosted glass surface. */
+.glass {
+  background: color-mix(in srgb, var(--surface) 72%, transparent);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid var(--color-line);
+}
+
+/* Soft layered card shadow. */
+.shadow-soft {
+  box-shadow:
+    0 1px 2px rgba(17, 9, 5, 0.04),
+    0 8px 24px rgba(17, 9, 5, 0.06),
+    0 24px 60px rgba(17, 9, 5, 0.05);
+}
+.dark .shadow-soft {
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.4),
+    0 16px 48px rgba(0, 0, 0, 0.45);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

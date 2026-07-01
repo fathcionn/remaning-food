@@ -1,0 +1,394 @@
+{
+  "common": {
+    "getApp": "Get the app",
+    "forRestaurants": "For restaurants",
+    "becomePartner": "Become a partner",
+    "learnMore": "Learn more",
+    "appStore": "App Store",
+    "googlePlay": "Google Play",
+    "downloadOn": "Download on the",
+    "getItOn": "Get it on",
+    "emailPlaceholder": "you@email.com",
+    "subscribe": "Notify me",
+    "subscribed": "You're on the list 🎉",
+    "newsletterError": "Something went wrong. Try again.",
+    "backHome": "Back to home"
+  },
+  "nav": {
+    "howItWorks": "How it works",
+    "categories": "Categories",
+    "impact": "Impact",
+    "forRestaurants": "For restaurants",
+    "about": "About",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "themeToggle": "Toggle dark mode",
+    "langSwitch": "Change language"
+  },
+  "hero": {
+    "badge": "Now live across Turkey",
+    "titlePre": "Great food,",
+    "titleHighlight": "last-minute",
+    "titlePost": "prices.",
+    "subtitle": "Discounted end-of-day food from restaurants and bakeries near you — fresh, tasty, and up to 70% off before they close.",
+    "ctaSecondary": "I run a restaurant",
+    "ratingNote": "Loved by 50k+ deal hunters",
+    "phoneAlt": "Kurtar app Discover screen showing nearby food deals",
+    "discoverTitle": "Discover",
+    "nearYou": "Near you",
+    "pickLater": "Pick up by {time}",
+    "bag": "Surprise Bag",
+    "left": "{n} left"
+  },
+  "marquee": {
+    "label": "Trusted by {n}+ partner restaurants & bakeries across Turkey"
+  },
+  "how": {
+    "eyebrow": "For food lovers",
+    "title": "Great deals in three taps",
+    "subtitle": "No coupons, no hassle. Find a deal, reserve it, and pick it up on your way home.",
+    "steps": [
+      {
+        "title": "Discover deals near you",
+        "body": "Open the map or list to see discounted meals from spots around you, updated in real time."
+      },
+      {
+        "title": "Reserve in seconds",
+        "body": "Grab a Surprise Bag or a specific item before it's gone. Pay in the app or at pickup."
+      },
+      {
+        "title": "Pick up & enjoy",
+        "body": "Show your pickup code, collect your food during the window, and savor the savings."
+      }
+    ]
+  },
+  "categories": {
+    "eyebrow": "Something for every craving",
+    "title": "Deals across every category",
+    "subtitle": "From flaky morning pastries to late-night burgers — there's always a great deal nearby.",
+    "items": [
+      { "name": "Bakery", "icon": "croissant" },
+      { "name": "Burgers", "icon": "beef" },
+      { "name": "Sweets", "icon": "cake" },
+      { "name": "Coffee & drinks", "icon": "coffee" },
+      { "name": "Pizza", "icon": "pizza" },
+      { "name": "Groceries", "icon": "shopping-basket" },
+      { "name": "Healthy", "icon": "salad" },
+      { "name": "Surprise Bags", "icon": "gift" }
+    ]
+  },
+  "impact": {
+    "eyebrow": "Big deals, bigger savings",
+    "title": "The savings add up fast",
+    "subtitle": "Every order means a great meal for less — here's what our community has grabbed so far.",
+    "items": [
+      { "id": "meals", "label": "Orders fulfilled", "suffix": "+" },
+      { "id": "deals", "label": "Deals grabbed", "suffix": "+" },
+      { "id": "money", "label": "Saved by customers", "prefix": "₺", "suffix": "+" },
+      { "id": "partners", "label": "Partner restaurants", "suffix": "+" }
+    ]
+  },
+  "features": {
+    "eyebrow": "Built for the deal",
+    "title": "Everything you need to save",
+    "titleAccent": "money on great food",
+    "heroNote": "Time left to grab it",
+    "subtitle": "A delightful, fast experience designed around your neighborhood.",
+    "items": [
+      {
+        "title": "Real-time deals with live countdowns",
+        "body": "See exactly what's available right now and how long you have to grab it before the window closes.",
+        "icon": "timer"
+      },
+      {
+        "title": "Map of nearby deals",
+        "body": "Browse deals around you on an interactive map and filter by category, distance, and price.",
+        "icon": "map-pin"
+      },
+      {
+        "title": "Pickup codes & QR",
+        "body": "A simple code makes handover instant — no printouts, no awkward conversations.",
+        "icon": "qr-code"
+      },
+      {
+        "title": "Favorites & smart alerts",
+        "body": "Follow the spots you love and get notified the moment they post a fresh deal.",
+        "icon": "bell"
+      },
+      {
+        "title": "Ratings you can trust",
+        "body": "Real reviews from real customers help you pick the tastiest bags every time.",
+        "icon": "star"
+      },
+      {
+        "title": "Your savings tracker",
+        "body": "Watch the money you've saved grow with every order — see exactly how much each deal saved you.",
+        "icon": "wallet"
+      }
+    ]
+  },
+  "screenshots": {
+    "eyebrow": "Take a look",
+    "title": "Beautiful, fast, and made for the moment",
+    "subtitle": "A glimpse of the Kurtar experience.",
+    "shots": [
+      { "caption": "Discover deals on a live map" },
+      { "caption": "Reserve a Surprise Bag in seconds" },
+      { "caption": "Show your pickup code" },
+      { "caption": "Track your savings" }
+    ]
+  },
+  "restaurantsTeaser": {
+    "eyebrow": "For restaurants & bakeries",
+    "title": "Turn surplus into revenue",
+    "subtitle": "List what's left at the end of the day and earn from stock you'd otherwise lose — while reaching a whole new wave of nearby customers.",
+    "bullets": [
+      "Earn revenue from unsold food",
+      "Reach new customers in your neighborhood",
+      "Move leftover stock before closing",
+      "Free to start — no upfront cost"
+    ],
+    "cta": "Become a partner",
+    "dashboardLabel": "Partner dashboard",
+    "todayRescued": "Sold today",
+    "revenue": "Revenue recovered"
+  },
+  "testimonials": {
+    "eyebrow": "Loved by the community",
+    "title": "People (and places) love a good deal",
+    "items": [
+      {
+        "quote": "I save money every week and the Surprise Bags are genuinely exciting. My bakery haul this morning was unreal.",
+        "name": "Elif Y.",
+        "role": "Customer · İstanbul",
+        "rating": 5
+      },
+      {
+        "quote": "Our end-of-day trays used to just sit there. Now they sell out in minutes and we've gained loyal regulars.",
+        "name": "Mehmet Fırın",
+        "role": "Bakery owner · İzmir",
+        "rating": 5
+      },
+      {
+        "quote": "Picking up dinner on my way home for a third of the price never gets old. The app is so smooth.",
+        "name": "Can D.",
+        "role": "Customer · Ankara",
+        "rating": 5
+      },
+      {
+        "quote": "Setup took ten minutes. The dashboard shows exactly how much extra revenue we've earned.",
+        "name": "Zeynep · Café Mola",
+        "role": "Restaurant · İstanbul",
+        "rating": 5
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Good to know",
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "Is the food fresh and safe?",
+        "a": "Yes. Everything listed is perfectly good food that simply wasn't sold in time. Partners follow the same food-safety standards as their regular service, and allergen info is shown on each deal."
+      },
+      {
+        "q": "How does pickup work?",
+        "a": "Reserve in the app, then visit the spot during the pickup window shown on your order. Show your pickup code or QR, and you're done."
+      },
+      {
+        "q": "How do I pay?",
+        "a": "Pay securely in the app with a card, or choose cash on pickup where available. Your receipt and pickup code live in your order history."
+      },
+      {
+        "q": "Which cities is Kurtar in?",
+        "a": "We're live in major cities across Turkey and adding new neighborhoods every week. Open the app to see what's near you."
+      },
+      {
+        "q": "How do restaurants join?",
+        "a": "It's free to start. Sign up on our For restaurants page, list your surplus in seconds, and start recovering revenue today."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Great deals, before they're gone.",
+    "subtitle": "Join thousands of deal hunters near you. Download Kurtar free, or leave your email and we'll send you a link.",
+    "note": "No spam, ever. Unsubscribe anytime."
+  },
+  "footer": {
+    "tagline": "Great food at last-minute prices, near you.",
+    "newsletterTitle": "Get the deals digest",
+    "madeWith": "Great food, better prices",
+    "rights": "All rights reserved.",
+    "columns": {
+      "product": {
+        "title": "Product",
+        "links": [
+          { "label": "How it works", "href": "/#how" },
+          { "label": "Categories", "href": "/#categories" },
+          { "label": "Impact", "href": "/#impact" },
+          { "label": "Features", "href": "/#features" }
+        ]
+      },
+      "company": {
+        "title": "Company",
+        "links": [
+          { "label": "About", "href": "/about" },
+          { "label": "For restaurants", "href": "/restaurants" },
+          { "label": "Careers", "href": "/about" },
+          { "label": "Press", "href": "/about" }
+        ]
+      },
+      "legal": {
+        "title": "Legal",
+        "links": [
+          { "label": "Privacy Policy", "href": "/privacy" },
+          { "label": "Terms of Service", "href": "/terms" },
+          { "label": "Cookie Policy", "href": "/privacy" }
+        ]
+      },
+      "support": {
+        "title": "Support",
+        "links": [
+          { "label": "Help center", "href": "/about" },
+          { "label": "Contact", "href": "/about" },
+          { "label": "Food safety", "href": "/about" }
+        ]
+      }
+    }
+  },
+  "restaurants": {
+    "hero": {
+      "badge": "For restaurants & bakeries",
+      "titlePre": "Stop throwing money",
+      "titleHighlight": "in the bin.",
+      "titlePost": "",
+      "subtitle": "List your end-of-day surplus on Kurtar and earn revenue, reach new customers, and sell out before closing — with zero upfront cost.",
+      "cta": "Become a partner",
+      "note": "Free to start · 10-minute setup · No monthly fee"
+    },
+    "how": {
+      "eyebrow": "How partnering works",
+      "title": "From surplus to sold in four steps",
+      "steps": [
+        { "title": "List in seconds", "body": "Add what's left as a Surprise Bag or specific item, set a price and pickup window." },
+        { "title": "Customers reserve", "body": "Nearby food lovers discover and reserve your deals in real time." },
+        { "title": "They pick up", "body": "Confirm the pickup code at handover — fast and contactless." },
+        { "title": "You earn revenue", "body": "Get paid for stock that would have gone unsold, and watch your sales grow." }
+      ]
+    },
+    "benefits": {
+      "eyebrow": "Why partners love Kurtar",
+      "title": "Good for business, great for your bottom line",
+      "items": [
+        { "title": "Extra revenue", "body": "Recover the cost of unsold food instead of writing it off.", "icon": "trending-up" },
+        { "title": "New customers", "body": "Get discovered by nearby people who become loyal regulars.", "icon": "users" },
+        { "title": "Move stock", "body": "Sell leftover stock fast before closing instead of losing it.", "icon": "tag" },
+        { "title": "Full dashboard", "body": "Track orders, revenue recovered, and units sold in real time.", "icon": "layout-dashboard" },
+        { "title": "No upfront cost", "body": "Free to start. You only share a small fee on what you sell.", "icon": "wallet" },
+        { "title": "Simple handover", "body": "Pickup codes and QR make every collection quick and clean.", "icon": "qr-code" }
+      ]
+    },
+    "stats": {
+      "title": "Partners are already winning",
+      "items": [
+        { "id": "revenue", "label": "Avg. monthly recovery", "prefix": "₺", "suffix": "+" },
+        { "id": "selltime", "label": "Avg. minutes to sell out", "suffix": " min" },
+        { "id": "rebooking", "label": "Customers who return", "suffix": "%" }
+      ]
+    },
+    "form": {
+      "eyebrow": "Get started",
+      "title": "Become a partner",
+      "subtitle": "Tell us about your spot and we'll be in touch within one business day.",
+      "name": "Restaurant / bakery name",
+      "contact": "Contact name",
+      "city": "City",
+      "phone": "Phone",
+      "email": "Email",
+      "namePlaceholder": "Altın Fırın",
+      "contactPlaceholder": "Your full name",
+      "cityPlaceholder": "İstanbul",
+      "phonePlaceholder": "+90 5XX XXX XX XX",
+      "emailPlaceholder": "you@business.com",
+      "submit": "Apply to join",
+      "submitting": "Sending…",
+      "successTitle": "Application received 🎉",
+      "successBody": "Thanks! Our partnerships team will reach out within one business day.",
+      "errorTitle": "Couldn't send",
+      "errorBody": "Please check your details and try again.",
+      "required": "This field is required",
+      "invalidEmail": "Enter a valid email"
+    },
+    "faq": {
+      "eyebrow": "Partner questions",
+      "title": "Questions from restaurants",
+      "items": [
+        { "q": "How much does it cost?", "a": "It's free to join. We take a small fee only on what you actually sell — there are no monthly charges or upfront costs." },
+        { "q": "How long does setup take?", "a": "About ten minutes. Create your business profile, add a deal, and you're live the same day." },
+        { "q": "Do I need new hardware?", "a": "No. Everything runs on the free partner app on your existing phone or tablet." },
+        { "q": "Who handles food safety?", "a": "You do, following your normal standards. We surface allergen info to customers and require accurate listings." }
+      ]
+    }
+  },
+  "about": {
+    "hero": {
+      "badge": "Our mission",
+      "titlePre": "Great food for less,",
+      "titleHighlight": "from spots near you.",
+      "titlePost": "",
+      "subtitle": "Kurtar is the marketplace for end-of-day food deals — helping people eat well for less and helping local spots sell what's left before closing."
+    },
+    "story": {
+      "title": "Why we built Kurtar",
+      "paragraphs": [
+        "Every evening, restaurants and bakeries are left with perfectly good food that simply didn't sell in time — fresh pastries, hot meals, and treats still worth enjoying.",
+        "Kurtar connects that food with people nearby who'd love to grab it for a fraction of the price. It's a win for your wallet and a win for local businesses that get to earn from every last item.",
+        "We started in Turkey with a simple belief: getting a great deal on great food should be effortless, affordable, and even a little bit delightful."
+      ]
+    },
+    "values": {
+      "title": "What we stand for",
+      "items": [
+        { "title": "Unbeatable prices", "body": "We measure success in great food at the lowest prices, near you.", "icon": "tag" },
+        { "title": "Fair for everyone", "body": "Great food at fair prices for customers, real revenue for partners.", "icon": "scale" },
+        { "title": "Support local", "body": "We grow neighborhood by neighborhood, supporting the spots you love.", "icon": "map-pin" },
+        { "title": "Delightfully simple", "body": "Grabbing a great deal should feel easy and joyful, never like a chore.", "icon": "sparkles" }
+      ]
+    },
+    "cta": {
+      "title": "Grab your next deal",
+      "subtitle": "Download the app or partner with us — every deal counts."
+    }
+  },
+  "legal": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "Last updated: placeholder date",
+      "intro": "This is placeholder content. Replace it with your reviewed privacy policy before launch. It should describe what data you collect, why, how it's stored, and users' rights.",
+      "sections": [
+        { "h": "Information we collect", "p": "Placeholder: account details, location used to show nearby deals, order history, and device information for notifications." },
+        { "h": "How we use information", "p": "Placeholder: to operate the service, show relevant deals, process orders, and improve the app." },
+        { "h": "Sharing", "p": "Placeholder: we share order details with the partner you buy from and trusted processors. We don't sell your data." },
+        { "h": "Your rights", "p": "Placeholder: access, correct, or delete your data, and manage notification preferences at any time." },
+        { "h": "Contact", "p": "Placeholder: reach our team at the contact email listed in the footer." }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "updated": "Last updated: placeholder date",
+      "intro": "This is placeholder content. Replace it with your reviewed terms before launch.",
+      "sections": [
+        { "h": "Using Kurtar", "p": "Placeholder: eligibility, account responsibilities, and acceptable use of the service." },
+        { "h": "Orders & pickup", "p": "Placeholder: reservations, payment, pickup windows, and cancellation policy." },
+        { "h": "Partners", "p": "Placeholder: listing accuracy, food-safety responsibility, and fees." },
+        { "h": "Liability", "p": "Placeholder: limitations of liability and disclaimers." },
+        { "h": "Changes", "p": "Placeholder: how and when these terms may change." }
+      ]
+    }
+  },
+  "notFound": {
+    "title": "This deal sold out first.",
+    "subtitle": "The page you're looking for isn't here — but there's plenty of good food waiting in the app.",
+    "home": "Back to home"
+  }
+}

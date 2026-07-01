@@ -1,0 +1,144 @@
+rules_version = '2';
+
+// Kurtar Firestore Security Rules
+// Principles:
+//  - Offers/restaurants are publicly readable (discovery).
+//  - A restaurant can only manage its OWN restaurant + offers.
+//  - Customers can't edit offers, except the constrained reservation decrement.
+//  - Prices/quantities are validated here; atomicity is guaranteed by the
+//    client transaction (and, in production, the reserve Cloud Function).
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+    function isUser(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+    function userRole() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role;
+    }
+    function ownsRestaurant(rid) {
+      return isSignedIn()
+        && get(/databases/$(database)/documents/restaurants/$(rid)).data.ownerUid == request.auth.uid;
+    }
+    // A reservation may ONLY decrement quantityRemaining (+ flip status); it can
+    // never touch prices, title, quantityTotal, etc.
+    function isReservation() {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(['quantityRemaining', 'status'])
+        && request.resource.data.quantityRemaining < resource.data.quantityRemaining
+        && request.resource.data.quantityRemaining >= 0
+        && resource.data.status == 'active';
+    }
+
+    // ---- users ----
+    match /users/{uid} {
+      allow read: if isUser(uid);
+      allow create: if isUser(uid)
+        && request.resource.data.uid == uid
+        && request.resource.data.role in ['customer', 'restaurant', 'admin'];
+      allow update: if isUser(uid)
+        && request.resource.data.uid == resource.data.uid
+        && request.resource.data.role == resource.data.role; // no self role-promotion
+      allow delete: if false;
+    }
+
+    // ---- categories ---- (public read; admin writes via console/seed)
+    match /categories/{id} {
+      allow read: if true;
+      allow write: if isSignedIn() && userRole() == 'admin';
+    }
+
+    // ---- restaurants ----
+    match /restaurants/{rid} {
+      allow read: if true;
+      allow create: if isSignedIn()
+        && userRole() == 'restaurant'
+        && request.resource.data.ownerUid == request.auth.uid
+        && request.resource.data.rating == 0
+        && request.resource.data.totalRatings == 0;
+      allow update: if ownsRestaurant(rid)
+        && request.resource.data.ownerUid == resource.data.ownerUid;
+      allow delete: if false;
+    }
+
+    // ---- offers ----
+    match /offers/{oid} {
+      allow read: if true;
+
+      allow create: if isSignedIn()
+        && userRole() == 'restaurant'
+        && ownsRestaurant(request.resource.data.restaurantId)
+        && request.resource.data.discountedPrice > 0
+        && request.resource.data.discountedPrice <= request.resource.data.originalPrice
+        && request.resource.data.quantityTotal > 0
+        && request.resource.data.quantityRemaining == request.resource.data.quantityTotal
+        && request.resource.data.status == 'active';
+
+      allow update: if (ownsRestaurant(resource.data.restaurantId)
+                         && request.resource.data.restaurantId == resource.data.restaurantId)
+                    || (isSignedIn() && userRole() == 'customer' && isReservation());
+
+      allow delete: if ownsRestaurant(resource.data.restaurantId);
+    }
+
+    // ---- orders ----
+    match /orders/{ordid} {
+      allow read: if isSignedIn()
+        && (resource.data.customerUid == request.auth.uid || ownsRestaurant(resource.data.restaurantId));
+
+      allow create: if isSignedIn()
+        && request.resource.data.customerUid == request.auth.uid
+        && request.resource.data.status == 'reserved'
+        && request.resource.data.quantity > 0;
+
+      allow update: if isSignedIn() && (
+        // customer cancels their own pending order
+        (resource.data.customerUid == request.auth.uid
+          && resource.data.status in ['reserved', 'paid']
+          && request.resource.data.status == 'cancelled')
+        // restaurant confirms pickup / marks no-show on its own order
+        || (ownsRestaurant(resource.data.restaurantId)
+          && resource.data.status in ['reserved', 'paid']
+          && request.resource.data.status in ['picked_up', 'no_show'])
+      );
+
+      allow delete: if false;
+    }
+
+    // ---- reviews ----
+    match /reviews/{revid} {
+      allow read: if true;
+      allow create: if isSignedIn()
+        && request.resource.data.customerUid == request.auth.uid
+        && request.resource.data.rating >= 1
+        && request.resource.data.rating <= 5;
+      allow update, delete: if isSignedIn() && resource.data.customerUid == request.auth.uid;
+    }
+
+    // ---- notifications ---- (created by Cloud Functions/admin only)
+    match /notifications/{nid} {
+      allow read: if isSignedIn() && resource.data.userUid == request.auth.uid;
+      allow update: if isSignedIn()
+        && resource.data.userUid == request.auth.uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['read']);
+      allow create, delete: if false;
+    }
+
+    // ---- offerTemplates ---- (recurring deals; restaurant manages its own)
+    match /offerTemplates/{tid} {
+      allow read: if ownsRestaurant(resource.data.restaurantId);
+      allow create: if isSignedIn()
+        && userRole() == 'restaurant'
+        && ownsRestaurant(request.resource.data.restaurantId);
+      allow update, delete: if ownsRestaurant(resource.data.restaurantId);
+    }
+
+    // ---- charities ---- (public read; admin/seed writes)
+    match /charities/{cid} {
+      allow read: if true;
+      allow write: if isSignedIn() && userRole() == 'admin';
+    }
+  }
+}
